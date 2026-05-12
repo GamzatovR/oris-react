@@ -1,0 +1,369 @@
+.width {
+            max-width: 940px;
+            width: 100%;
+        }
+        
+        .flex {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .first-part {
+            display: flex;
+            gap: 40px;
+            font-family: Arial, sans-serif;
+            color: #222;
+            padding: 24px;
+            min-width: 500px;
+        }
+        
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            padding-right: 80px;
+        }
+        .krug{
+            border-radius: 30px;
+            background-color: #edf2f5;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .likee{
+            margin-left: 60px;
+            border-radius: 30px;
+            background-color: #ffffff;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .likee:hover{
+            background-color: #aeaeae;
+        }
+
+        .krugy {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        .price-block {
+            color: rgb(0, 0, 0);
+            display: inline-flex;
+
+        }
+        
+        .main-price {
+            font-size: 25px;
+            font-weight: 800;
+            line-height: 1;
+            color: #333;
+        }
+        
+        .price-label {
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.3;
+            opacity: 0.9;
+        }
+        
+        .price-label span {
+            font-size: 12px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+        
+        .checkmark {
+            color: #2e7d32;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .detail-text {
+            font-size: 14px;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        .find-cheaper-btn {
+            width: 100%;
+            background: #ffffff;
+            color: #495057;
+            border: 1px solid #ced4da;
+            border-radius: 30px;
+            padding: 14px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 12px;
+            transition: all 0.2s;
+        }
+        
+        .find-cheaper-btn:hover {
+            background: #f8f9fa;
+            border-color: #9fa5ac;
+        }
+        
+        .request-tour-btn {
+            width: 100%;
+            background: #ffa300;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        
+        .request-tour-btn:hover {
+            background: #d18400;
+        }
+        
+        .color-shapka {
+            background-color: white;
+            height: 56px;
+        }
+        
+        .bluePart_color {
+            background-color: #2689ca;
+            min-height: 468px;
+            padding: 20px 0;
+        }
+        
+        .white_Part_In_Blue_Part {
+            background: white;
+            border-radius: 12px;
+            margin-top: 20px;
+            display: flex;
+            gap: 80px;
+            height: 325.5px;
+            overflow: hidden;
+        }
+        
+        .priceBlock {
+            min-width: 365px;
+            background-color: #ebebeb;
+        }
+                
+        .second-part {
+            box-sizing: border-box;
+            padding: 16px 24px;
+        }
+
+        .price-details{
+            padding-top: 95px;
+        }
+
+        .shapka {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 20px;
+            height: 100%;
+        }
+        
+        .TVTourCardOperatorLogo {
+            height: 32px;
+            margin-left: auto;
+        }
+        
+        .stars p {
+            color: #ffb400;
+            font-size: 24px;
+            margin: 10px 0;
+        }
+        
+        .title {
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        
+        .bluePart {
+            color: white;
+        }
+
+        .downWhite{
+            box-sizing: content-box;
+            padding: 30px 25px 45px;
+        }
+        .listButtons{
+            display: flex;
+            flex-wrap: nowrap;
+            overflow: hidden;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        .but{
+            margin-right: 10px;
+            font-size: 13px;
+            padding: 11px 20px;
+            min-width: 100px;
+            box-sizing: border-box;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            white-space: nowrap;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color .2s ease, background-color .2s ease;
+            font-family: "Open Sans", "Trebuchet MS", arial, sans-serif;
+            color:#5c6672;
+            background-color: #edf2f5;
+        }
+        .but:hover{
+            background-color: #c0c3c5;
+        }
+        .hotBut{
+            color: #fff;
+            background-color: #5c6672;
+        }
+        .hotBut:hover{
+            background-color: #464d56;
+        }
+
+        svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+
+        .slider {
+            width: 570px; /* Фиксированная ширина слайдера */
+            height: 392px;
+            overflow: hidden; /* Обрезаем всё, что выходит за границы контейнера */
+            position: relative; /* Необходимо для правильного позиционирования кнопок */
+        }
+
+        /* Контейнер всех слайдов */
+        .slides {
+            display: flex; /* Размещаем слайды в одну линию */
+            transition: transform 0.5s ease-in-out; /* Анимация плавного смещения */
+        }
+
+        /* Каждый отдельный слайд */
+        .slide {
+            width: 100%; /* Занимает всю ширину контейнера */
+            flex: 0 0 100%;
+        }
+
+        /* Стили для изображений */
+        .slide img {
+            width: 100%; /* Картинки растягиваются на весь слайд */
+            display: block; /* Убираем пробелы вокруг изображений */
+        }
+
+        /* Кнопки «Назад» и «Вперёд» */
+        .prev, .next {
+            position: absolute; /* Позволяет располагать кнопки поверх слайдов */
+            top: 50%; /* Размещаем по вертикали по центру */
+            transform: translateY(-50%); /* Сдвигаем кнопки вверх на половину их высоты */
+            background: rgba(0, 0, 0, 0.5); /* Полупрозрачный фон кнопок */
+            color: white; /* Белый цвет текста */
+            border: none; /* Убираем границы */
+            padding: 10px; /* Отступы внутри кнопки */
+            cursor: pointer; /* Изменяем курсор на указатель */
+            font-size: 18px; /* Размер шрифта */
+            font-weight: bold; /* Делаем текст жирным */
+            z-index: 2; /* Размещаем кнопки выше всех элементов */
+        }
+
+        /* Позиционируем кнопку «Назад» слева */
+        .prev {
+            left: 10px;
+        }
+
+        /* Позиционируем кнопку «Вперёд» справа */
+        .next {
+            right: 10px;
+        }
+
+        .rating{
+            display: flex;
+            background-color: #edf2f5;
+            border-radius: 5px;
+            box-sizing: content-box;
+            height: 58px;
+        }
+        .number{
+            box-sizing: border-box;
+            width: 70px;
+            position: relative;
+            background-color: #5c6672;
+            border-radius: 5px 0 0 5px;
+            color: #fff;
+            padding: 12px 17px;
+            font-size: 25px;
+            font-weight: 700;
+            line-height: 34px;
+        }
+        .Horosho{
+            box-sizing: border-box;
+            width: calc(100% - 70px);
+            padding: 9px 22px;
+            border-radius: 0 5px 5px 0;
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 24px;
+            color: #5c6672;
+            display: flex;
+            flex-direction: column;
+        }
+        .Horosho span{
+            font-size: 10px;
+            line-height: 14px;
+            color: #5c6672;
+            text-transform: uppercase;
+        }
+        .sliderAndRating{
+            display: inline-flex;
+        }
+        .line{
+            height: 0.2px;
+            background-color: #5c6672;
+        }
+        .obshayaInform{
+            position: relative;
+            width: calc(100% - 200px);
+            page-break-inside: avoid;
+            border-top: 1px solid #ddd;
+            padding: 15px 0 15px 200px;
+            color: #5c6672;
+            
+        }
+        .texts{
+            position: absolute;
+            left: 30px;
+            display: block;
+            font-weight: 700;
+            text-align: left;
+            color: #333;
+        }
+        .infa{
+            display:flex;
+            flex-direction: column;
+        }
+        .InDownWhite{
+            padding: 9px;
+            border:1px solid #495057;
+            border-radius: 5px;
+        }
