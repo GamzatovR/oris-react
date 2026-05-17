@@ -33,11 +33,13 @@
 
         .budget-header {
             cursor: pointer;
-            font-weight: bold;
             padding: 8px;
             background: transparent;
             border-radius: 6px;
+            color: #5c6672;
+            font-size: 13px;
         }
+        
 
         .budget-body {
             display: none;
@@ -206,7 +208,6 @@
             background-color: rgb(238, 238, 238);
             padding: 20px;
             box-sizing: content-box;
-            padding-bottom: 45px;
         }
 
         .filters{
@@ -327,10 +328,7 @@
             gap: 20px 20px;
         }
 
-        .first-part{
-            flex: 230;
-            max-width: 235px;
-        }
+        
         .second-part{
             min-width: 660px;
         }
@@ -345,10 +343,11 @@
             position: relative;
             display: flex;
             background-color: white;
+            flex-direction: row;
+            justify-content: space-between;
         }
         .obshee label{
             display: flex;
-            min-width: 50%;
             top: 5px;
             text-transform: uppercase;
             display: block;
@@ -394,7 +393,7 @@
         }
 
         .stars{
-            display: inline-flex;
+            gap: 8px;
         }
         .stars label{
             position: static;
@@ -518,7 +517,6 @@
 }
 
 .hotel-header {
-    display: flex;
     align-items: baseline;
     gap: 8px;
     margin-bottom: 6px;
@@ -531,10 +529,12 @@
 }
 
 .titleHotel {
-    font-size: 22px;
-    font-weight: 600;
-    color: #222;
+    font-family: "Open Sans", "Trebuchet MS", arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
     line-height: 1.2;
+    letter-spacing: -.48px;
 }
 
 .adres {
@@ -551,23 +551,27 @@
     align-items: flex-start;
 }
 
-.ratings {
+.ratingsi {
+    position: absolute;
     background: #4CAF50;
     color: white;
-    padding: 6px 10px;
-    border-radius: 4px;
+    padding: 0px 5px;
+    border-radius: 2px;
     font-weight: 600;
-    font-size: 16px;
-    min-width: 60px;
+    font-size: 14px;
+    font-family: "Open Sans";
     text-align: center;
     flex-shrink: 0;
     line-height: 1;
+    margin: 0px 5px 0px 0px;
 }
 
 .opisanieAndRating p {
-    color: #444;
-    font-size: 14px;
-    line-height: 1.5;
+    font-family: "Open Sans", "Trebuchet MS", arial, sans-serif;
+    text-indent: 35px;
+    color: #5c6672;
+    font-size: 13px;
+    line-height: 1.39;
     margin: 0;
     flex: 1;
 }
@@ -623,24 +627,7 @@
     white-space: nowrap;
 }
 
-.arrow {
-    width: 40px;
-    height: 40px;
-    background: #5a5f66;
-    color: white;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    cursor: pointer;
-    transition: background 0.2s;
-    flex-shrink: 0;
-}
 
-.arrow:hover {
-    background: #42464d;
-}
 
 #hotelsPlaceholder{
     display: flex;
@@ -733,4 +720,888 @@
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+}
+
+.OneLine{
+    display: flex;
+    gap: 8px;
+    padding-top: 40px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+.buttons{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 32px;
+    min-width: 32px;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    border-radius: 4px;
+    padding: 0 12px;
+    gap: 4px;
+    background-color: #EDF2F5;
+    border-width: 0;
+}
+.buttons:hover{
+    background-color:#dbe5eb;
+}
+
+.notJustButtons{
+    background-color:#fff;
+}
+.notJustButtons:hover{
+    background-color: #dbe5eb;
+}
+.buttons label{
+    font-family: Open Sans, "Trebuchet MS", arial, sans-serif;
+    color: #5c6672
+}
+.rashirenye{
+    flex-grow: 1;
+}
+.eye{
+    width: 22px;
+    height: 16px;
+}
+.globus{
+    width: 16px;
+}
+.JustNardoGrayPart{
+    background-color: #edf2f5;
+    display: flex;
+    padding: 13px 12px;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.JustBluePart{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    background-color:#e2f1fb;
+    padding: 20px;
+    color: #31708f;
+}
+.InBluePart{
+    font-weight: 700;
+}
+.StrelkaInCircle{
+    display: inline-flex;
+    height: 32px;
+    min-width: 32px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 32px;
+    cursor: pointer;
+    text-align: center;
+    text-overflow: ellipsis;
+    background-color: #fff;
+}
+.StrelkaInCircle:hover{
+    background-color: #8faec152;
+}
+
+.arrow {
+    background-color: #5a5f66;
+}
+
+.arrow:hover {
+    background: #42464d;
+}
+
+.help-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    padding: 16px 24px;
+    background-color: #ebf1f6; /* Тот самый легкий серо-синий фон */
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.help-banner__text {
+    color: #2c3135; /* Темный насыщенный цвет текста */
+    font-size: 16px;
+    font-weight: 700; /* Жирный шрифт как на фото */
+    margin: 0;
+    line-height: 1.4;
+}
+
+.help-banner__button {
+    background-color: #fca130; /* Оранжевый цвет кнопки */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    white-space: nowrap;
+}
+
+/* Эффект при наведении для отзывчивости интерфейса */
+.help-banner__button:hover {
+    background-color: #e58f23;
+}
+
+.help-banner__button:active {
+    transform: scale(0.98);
+}
+
+.line {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  width: 100%;
+  margin: 16px 0;
+}
+
+.search-banner__button{
+    padding: 10px 24px;
+}
+
+.naytiDiv{
+    display: flex;
+    justify-content: center;
+}
+.justHren{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 450px; /* Высота как на скрине */
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Слайды с эффектом плавного исчезновения (Fade) */
+.slidesi {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.slidesi.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+/* Темное затемнение поверх картинки для читаемости текста */
+.slidesi::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+/* Контент внутри слайда */
+.slide-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    color: #fff;
+}
+
+/* Плашка "Страны" в левом верхнем углу */
+.badge-countries {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    background-color: #2c3135;
+    color: #fff;
+    padding: 6px 20px 6px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    z-index: 10;
+    /* Форма стрелки/тега как на фото */
+    clip-path: polygon(0% 0%, 85% 0%, 100% 50%, 85% 100%, 0% 100%);
+}
+
+.slide-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0 0 25px 0;
+    letter-spacing: 1px;
+}
+
+/* Строка с флагом, названием и ценой */
+.slide-info-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Спрайт флага */
+.flag-sprite {
+    width: 60px;
+    height: 40px;
+    background-repeat: no-repeat;
+    border-radius: 2px;
+}
+
+.country-text {
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Белая кнопка с ценой */
+.price-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    color: #2c3135;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: transform 0.2s;
+}
+
+.price-button:hover {
+    transform: scale(1.03);
+}
+
+.arrow-icon {
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    background-color: #5c6672;
+}
+
+/* Пагинация (кружочки) */
+.slider-pagination {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.pagination-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.pagination-dot.active {
+    background-color: #ffffff;
+    transform: scale(1.2);
+}
+
+.barContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px; /* Точный отступ между табами */
+    background-color: #ededed; /* Светло-серый фон как на фото */
+    padding: 20px 40px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.categoryItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px; /* Расстояние между иконкой и текстом */
+    cursor: pointer;
+    user-select: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.categoryItem:hover {
+    opacity: 0.7;
+    transform: translateY(-1px);
+}
+
+.icon {
+    height: 35px; /* Фиксированная высота для выравнивания по сетке */
+    width: auto;
+    object-fit: contain;
+}
+
+.label {
+    font-size: 13px;
+    color: #4a5568; /* Цвет текста */
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Главный контейнер-строка */
+.filter-panel-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    font-family: system-ui, -apple-system, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Общий стиль для колонок фильтра */
+.panel-item {
+    display: flex;
+    flex-direction: column;
+    margin-right: 30px;
+}
+
+/* Лейблы над элементами (ДАТА, ОТ 0, БЕЗ ВИЗ) */
+.panel-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Кастомные размеры под инпуты как на скрине */
+.date-select {
+    width: 160px;
+}
+
+.slider-item {
+    width: 150px;
+}
+
+/* Сортировка уезжает в правый край */
+.sort-item {
+    margin-left: auto;
+    margin-right: 0;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sort-title {
+    font-size: 14px;
+    color: #2c3135;
+    margin-right: 10px;
+}
+
+.sort-select {
+    width: 180px;
+}
+
+/* --- СТИЛИЗАЦИЯ ANT DESIGN (Кастомизация под фото) --- */
+
+/* Селекты (Dropdown) */
+.filter-panel-row .ant-select .ant-select-selector {
+    border: 1px solid #cccccc !important;
+    border-radius: 0px !important; /* Квадратные углы как на фото */
+    height: 36px !important;
+    display: flex;
+    align-items: center;
+    box-shadow: none !important;
+}
+
+.filter-panel-row .ant-select-selection-item {
+    font-size: 14px;
+    color: #2c3135 !important;
+}
+
+/* Слайдер */
+.panel-slider {
+    margin: 12px 0 0 0 !important;
+    padding: 0 !important;
+}
+
+.filter-panel-row .ant-slider-rail {
+    background-color: #e5e5e5 !important;
+    height: 4px !important;
+}
+
+.filter-panel-row .ant-slider-track {
+    background-color: #b5b5b5 !important; /* Серый трек */
+    height: 4px !important;
+}
+
+.filter-panel-row .ant-slider-handle {
+    width: 16px !important;
+    height: 16px !important;
+    background-color: #ffffff !important;
+    border: 1px solid #b5b5b5 !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    margin-top: -6px !important;
+}
+
+.filter-panel-row .ant-slider-handle::after {
+    display: none !important; /* Прячем внутреннее синее кольцо AntD */
+}
+
+/* Чекбокс */
+.panel-checkbox {
+    margin-top: 5px;
+}
+
+.filter-panel-row .ant-checkbox .ant-checkbox-inner {
+    border: 1px solid #cccccc !important;
+    border-radius: 4px !important;
+    width: 18px;
+    height: 18px;
+}
+
+.filter-panel-row .ant-checkbox-checked .ant-checkbox-inner {
+    background-color: #b5b5b5 !important;
+    border-color: #b5b5b5 !important;
+}
+
+.country-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Отступ между карточками стран */
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.country-card {
+    background: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Верхняя текстовая панель */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 30px;
+    gap: 40px;
+}
+
+.header-left {
+    flex: 1;
+}
+
+/* Строка заголовка с погодой */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.country-name {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3135;
+    margin: 0;
+}
+
+.weather-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.weather-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.weather-item.air { color: #fca130; }   /* Оранжевый для воздуха */
+.weather-item.water { color: #4ba3e3; } /* Синий для воды */
+
+.weather-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Описание */
+.country-desc {
+    font-size: 14px;
+    color: #5c6672;
+    line-height: 1.6;
+    margin: 0;
+    text-align: left;
+}
+
+/* Правая часть хедера (Цена + Кнопка) */
+.header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    min-width: 200px;
+}
+
+.price-box {
+    font-size: 16px;
+    color: #5c6672;
+}
+
+.price-box span {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c3135;
+    margin-left: 5px;
+}
+
+.more-button {
+    background-color: #fca130;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 32px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background-color 0.2s;
+    margin-top: 15px;
+}
+
+.more-button:hover {
+    background-color: #e58f23;
+}
+
+/* Нижняя часть (Изображение с тегами) */
+.card-image-block {
+    position: relative;
+    width: 100%;
+    height: 380px; /* Фиксированная высота как на фото */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Стек тегов поверх картинки */
+.tags-overlay-stack {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.tag-item {
+    background-color: rgba(44, 49, 53, 0.85); /* Темный полупрозрачный фон */
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 4px;
+    width: fit-content;
+    letter-spacing: 0.5px;
+    letter-spacing: 1px;
+}
+
+.bolsheCountry{
+    font-weight: 700;
+    background-color: #666;
+}
+.bolsheCountry:hover{
+    background-color: #3a3a3a;
+}
+.seredina{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/* Общие стили футера */
+.footer {
+    width: 100%;
+    margin: 40px auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding: 0 20px;
+    padding-top: 40px;
+    box-sizing: border-box;
+    background-color: #293033;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    margin: auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-bottom: 80px;
+}
+
+.footer-info {
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.actualPrice {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    font-family: courier new, courier, monospace;
+}
+
+/* Контейнер сетки (Тёмная плашка как на фото) */
+.MinPriceForCountryes {
+    border-radius: 4px;
+    flex-wrap: wrap;
+    display: flex;
+    /* Автоматическая сетка по 6 колонок. Если не влезает — переносит */
+    grid-template-columns: repeat(6, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+/* Карточка отдельной страны */
+.country-price-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.country-price-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Стилизация элемента флага под размеры в карточке */
+.country-flag {
+    width: 40px;
+    height: 26px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+
+/* Информационный текстовый блок */
+.country-card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+.country-card-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2c3135;
+    margin-bottom: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.country-card-price {
+    font-size: 13px;
+    color: #7f8c99;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Серая стрелочка справа */
+.arrow-svg {
+    color: #b0bac5;
+    font-size: 13px;
+    font-family: monospace;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+/* Основной контейнер (без фонового цвета) */
+.footer-contacts-container {
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #a0b0b9; /* Светло-серый аккуратный текст для темного фона */
+    padding-top: 30px;
+    box-sizing: border-box;
+}
+
+/* Верхняя строка распределения контента */
+.footer-main-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Стили заголовков и копирайтов */
+.copyright {
+    font-size: 14px;
+    color: #ffffff; /* Белый цвет как на фото */
+    margin: 0;
+}
+
+.agency-title {
+    font-size: 13px;
+    color: #829299;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.credentials {
+    font-size: 14px;
+    line-height: 1.6;
+}
+.credentials p {
+    margin: 0;
+}
+.credentials a {
+    color: #a0b0b9;
+    text-decoration: none;
+}
+
+.map-link {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    width: fit-content;
+    transition: opacity 0.2s;
+}
+.map-link:hover {
+    opacity: 0.8;
+}
+
+/* Телефон */
+.phone-block {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 10px;
+}
+.phone-block a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Изображение большого WhatsApp */
+.footer-whatsapp-large {
+    flex-shrink: 0;
+}
+
+.whatsapp-big-img {
+    height: 44px; /* Оптимальная высота плашки по макету */
+    width: auto;
+    object-fit: contain;
+    display: block;
+    cursor: pointer;
+}
+
+/* --- НИЖНЯЯ СТРОКА С СОЦСЕТЯМИ --- */
+.footer-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #2d3842; /* Тонкий разделитель над соцсетями */
+    padding-top: 25px;
+}
+
+.social-media-block {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.social-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #829299;
+    letter-spacing: 1px;
+}
+
+/* Блок иконок */
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.icon-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.icon-link:hover {
+    transform: scale(1.1);
+}
+
+.icon-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Кнопка "Наверх" */
+.scroll-top-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0;
+    padding-bottom: 5px;
+    transition: opacity 0.2s;
+}
+
+.scroll-top-btn:hover {
+    opacity: 0.7;
 }

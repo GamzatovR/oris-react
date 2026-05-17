@@ -201,6 +201,6 @@ export const tours = [
   }
 ];
 
-export const cities = ["Город", "City", "Город", "City", "Город", "City", "Город", "City", "Город", "City",];
+export const cities = ["Город1", "City2", "Город3", "City4", "Город5", "City6", "Город7", "City8", "Город9", "City10",];
 
 export default cities;

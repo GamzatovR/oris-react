@@ -8,6 +8,14 @@ import NumOfTurist from "../../NumOfTurist";
 import DisplayTours from "../../DisplayTours";
 import CityList from "../../CityList";
 import HotelsList from "../../HotelsList";
+import StarsInFilters from "../../StarsInFilters";
+import EnterBudget from "../../EnterBudget";
+import SelectTypeHotel from "../../SelectTypeHotel";
+import SelectPitanie from "../../SelectPitanie";
+import SelectFilters from "../../SelectFilters";
+import PartAfterFilters from "../../PartAfterFilters";
+import PartAfterToursCards from "../../PartsAfterTourCards";
+import Footer from "../../Footer";
 
 const Tours = () => {
     return (
@@ -52,7 +60,7 @@ const Tours = () => {
                 </div>
             </div>
             <div>
-                <div className="container seredina">
+                <div className="container">
                     <div>
                         <ul className="navigate">
                             <li />
@@ -74,23 +82,23 @@ const Tours = () => {
                         <div className="blue_part">
                         <div className="search-toggle">
                             <label className="toggle-option">
-                            <input
-                                className="inputs"
-                                type="radio"
-                                name="searchType"
-                                defaultValue="tours"
-                                defaultChecked=""
-                            />
-                            <span className="toggle-label">✈️ Туры с перелётом</span>
+                                <input
+                                    className="inputs"
+                                    type="radio"
+                                    name="searchType"
+                                    defaultValue="tours"
+                                    defaultChecked=""
+                                />
+                                <span className="toggle-label">✈️ Туры с перелётом</span>
                             </label>
                             <label className="toggle-option" style={{ marginLeft: 10 }}>
-                            <input
-                                className="inputs"
-                                type="radio"
-                                name="searchType"
-                                defaultValue="hotels"
-                            />
-                            <span className="toggle-label">🏨 Отели</span>
+                                <input
+                                    className="inputs"
+                                    type="radio"
+                                    name="searchType"
+                                    defaultValue="hotels"
+                                />
+                                <span className="toggle-label">🏨 Отели</span>
                             </label>
                         </div>
                         <div id="tour-filters" className="filters-block active">
@@ -117,90 +125,51 @@ const Tours = () => {
                         </div>
                         </div>
                         <div className="gray-part SearchingFormFlexBlock">
-                        <div className="first-part SearchingFormColumnFlexBlock">
-                            <div className="stars obshee">
-                            <label>Класс отеля</label>
-                            <select id="hotel-stars" className="mnogoSelectov">
-                                <option value="">Любое</option>
-                                <option value={1}>⭐</option>
-                                <option value={2}>⭐⭐</option>
-                                <option value={3}>⭐⭐⭐</option>
-                                <option value={4}>⭐⭐⭐⭐</option>
-                                <option value={5}>⭐⭐⭐⭐⭐</option>
-                            </select>
+                            <div className="first-part SearchingFormColumnFlexBlock">
+                                
+                                <StarsInFilters />
+                                
+                                <CityList />
+                                
+                                <EnterBudget />
                             </div>
                             
-                            <CityList />
-                            
-                            <div className="filter-group obshee">
-                                <div className="budget-header" id="budgetToggle">
-                                    💰 Бюджет
+                            <div className="second-part">
+                                <div className="SearchingFormFlexBlock">
+                                    
+                                    <SelectTypeHotel />
+
+                                    <SelectPitanie />
+
+                                    <SelectFilters />
+                                    
                                 </div>
-                                <div className="budget-body" id="budgetBody">
-                                    <input type="number" id="budgetMin" placeholder="От" min={0} />
-                                    <input type="number" id="budgetMax" placeholder="До" min={0} />
-                                </div>
-                            </div>
-                        </div>
-                        <div className="second-part">
-                            <div className="SearchingFormFlexBlock">
-                                <div className="typeHotel svo obshee">
-                                    <label className="p">Тип отеля</label>
-                                    <select id="type-Hotel" className="mnogoSelectov">
-                                        <option>Любой</option>
-                                        <option>Отель</option>
-                                        <option>База отдыха</option>
-                                        <option>Гостевой дом</option>
-                                        <option>Апартаменты</option>
-                                        <option>Вилла</option>
-                                        <option>Хостел</option>
-                                    </select>
-                                </div>
-                                <div className="pitanie svo obshee">
-                                    <label className="p">Питание</label>
-                                    <select id="hotel-pitanie" className="mnogoSelectov">
-                                        <option value="">Любое</option>
-                                        <option value="On">Включено</option>
-                                        <option value="Off">Не включено</option>
-                                    </select>
-                                </div>
-                                <div className="rating svo obshee">
-                                    <label className="p">Рейтинг</label>
-                                    <select id="ratingy" className="mnogoSelectov">
-                                        <option value="">Любой</option>
-                                        <option value={3.0}>3,0 и более</option>
-                                        <option value="3.5">3,5 и более</option>
-                                        <option value={4.0}>4,0 и более</option>
-                                        <option value="4.5">4,5 и более</option>
-                                    </select>
-                                </div>
-                                <div className="rashirennieFiltry svo obshee">
-                                    <label className="p">Расширенные фильтры</label>
-                                    <select id="shirokieFiltry" className="mnogoSelectov">
-                                        <option>Первая линия</option>
-                                        <option>Песчанный пляж</option>
-                                        <option>Свой пляж</option>
-                                        <option>Гарантия мест</option>
-                                    </select>
+                                <HotelsList />
+                                <div className="SearchingFormFlexBlock">
+                                    <div className="svo obshee charter">
+                                        Только чартер
+                                        <input type="checkbox" />
+                                    </div>
+                                    <div className="svo obshee charter">
+                                        Гарантия мест в отеле
+                                        <input type="checkbox" />
+                                    </div>
+                                    <button id="searchToursBtn">Найти туры</button>
                                 </div>
                             </div>
-                            <HotelsList />
-                            <div className="SearchingFormFlexBlock">
-                                <div className="svo obshee charter">
-                                    Только чартер
-                                    <input type="checkbox" />
-                                </div>
-                                <div className="svo obshee charter">
-                                    Гарантия мест в отеле
-                                    <input type="checkbox" />
-                                </div>
-                                <button id="searchToursBtn">Найти туры</button>
-                            </div>
-                        </div>
                         </div>
                     </div>
+
+                    <PartAfterFilters />
+
                     <DisplayTours />
+
+                    <PartAfterToursCards />
+                    
+                    
+
                 </div>
+                <Footer />
             </div>
         </>
     );

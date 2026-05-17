@@ -8,7 +8,7 @@
             justify-content: center;
         }
         
-        .first-part {
+        .firsts-part {
             display: flex;
             gap: 40px;
             font-family: Arial, sans-serif;
@@ -161,7 +161,7 @@
             background-color: #ebebeb;
         }
                 
-        .second-part {
+        .seconds-part {
             box-sizing: border-box;
             padding: 16px 24px;
         }
@@ -297,7 +297,7 @@
             right: 10px;
         }
 
-        .rating{
+        .ratings{
             display: flex;
             background-color: #edf2f5;
             border-radius: 5px;
