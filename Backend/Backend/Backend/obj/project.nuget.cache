@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xJnO+9vuDcM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gamza\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\gamza\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

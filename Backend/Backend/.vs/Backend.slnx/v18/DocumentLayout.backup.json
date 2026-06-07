@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\dataseed\\hoteldataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\dataseed\\hoteldataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\dataseed\\tourfilterdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\dataseed\\tourfilterdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\backend.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|c:\\users\\gamza\\onedrive\\documentos\\oris-react\\backend\\backend\\backend\\models\\tourfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBD239A8-5730-4FD7-9679-4051063A5486}|Backend\\Backend.csproj|solutionrelative:backend\\models\\tourfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:622716734:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "Backend\\Models\\Hotel.cs",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Models\\Hotel.cs",
+              "RelativeToolTip": "Backend\\Models\\Hotel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:09:25.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Backend.http",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Backend.http",
+              "RelativeDocumentMoniker": "Backend\\Backend.http",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Backend.http",
+              "RelativeToolTip": "Backend\\Backend.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-07T14:25:50.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TourFilterDataSeed.cs",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\DataSeed\\TourFilterDataSeed.cs",
+              "RelativeDocumentMoniker": "Backend\\DataSeed\\TourFilterDataSeed.cs",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\DataSeed\\TourFilterDataSeed.cs",
+              "RelativeToolTip": "Backend\\DataSeed\\TourFilterDataSeed.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:37:50.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TourFilter.cs",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Models\\TourFilter.cs",
+              "RelativeDocumentMoniker": "Backend\\Models\\TourFilter.cs",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Models\\TourFilter.cs",
+              "RelativeToolTip": "Backend\\Models\\TourFilter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:24:57.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HotelDataSeed.cs",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\DataSeed\\HotelDataSeed.cs",
+              "RelativeDocumentMoniker": "Backend\\DataSeed\\HotelDataSeed.cs",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\DataSeed\\HotelDataSeed.cs",
+              "RelativeToolTip": "Backend\\DataSeed\\HotelDataSeed.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAAABMBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:20:13.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\gamza\\OneDrive\\Documentos\\oris-react\\Backend\\Backend\\Backend\\Program.cs",
+              "RelativeToolTip": "Backend\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:02:59.667Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
