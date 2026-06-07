@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useParams, Navigate } from "react-router-dom";
 import { tours } from "../../../data.js"
 import "./style.css"
 
@@ -6,7 +6,15 @@ const OneTour = () => {
 
     const { id } = useParams();
 
+    if (id === "" || isNaN(Number(id))) {
+      return <Navigate to="/404" replace />;
+    }
+
     const hotel = tours.find(hotel => hotel.id === +id);
+
+    if (!hotel) {
+      return <Navigate to="/404" replace />;
+    }
 
     return (
       <>

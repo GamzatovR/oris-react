@@ -1,18 +1,37 @@
-import { DownOutlined } from '@ant-design/icons';
-function EnterBudget(){
-    return (
-      <div className="filter-group obshee">
-        <div className="budget-header" id="budgetToggle">
-          Бюджет (РУБ)
-        </div>
-        <DownOutlined />
+import { useState } from "react";
+import { DownOutlined } from "@ant-design/icons";
 
+function EnterBudget() {
 
-        <div className="budget-body" id="budgetBody">
-          <input type="number" id="budgetMin" placeholder="От" min={0} />
-          <input type="number" id="budgetMax" placeholder="До" min={0} />
-        </div>
+  const [open, setOpen] = useState(false);
+
+  return (
+    <div className="filter-group obshee budget">
+
+      <div className="budget-header" onClick={() => setOpen(prev => !prev)} >
+        <span>Бюджет (РУБ)</span>
+
+        <DownOutlined className={open ? "arrowing activeing" : "arrowing"} />
       </div>
-    );
+
+
+      {open && (
+        <div className="budget-body">
+
+          <div className="price-input">
+
+            <input type="number" placeholder="От" min={0}/>
+
+            <span>—</span>
+
+            <input type="number" placeholder="До" min={0}/>
+
+          </div>
+
+        </div>
+      )}
+
+    </div>
+  );
 }
 export default EnterBudget;

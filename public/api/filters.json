@@ -1,0 +1,113 @@
+[
+  {
+    "id": "departure",
+    "type": "select",
+    "label": "Город вылета",
+    "placeholder": "Выберите город",
+    "defaultValue": "",
+    "options": [
+      { "value": "kazan", "label": "Казань" },
+      { "value": "moscow", "label": "Москва" },
+      { "value": "spb", "label": "Санкт-Петербург" }
+    ]
+  },
+  {
+    "id": "country",
+    "type": "select",
+    "label": "Страна",
+    "placeholder": "Выберите страну",
+    "defaultValue": "",
+    "options": [
+      { "value": "turkey", "label": "Турция" },
+      { "value": "egypt", "label": "Египет" },
+      { "value": "thailand", "label": "Тайланд" }
+    ]
+  },
+  {
+    "id": "tourists",
+    "type": "range_slider",
+    "label": "Туристы",
+    "min": 1,
+    "max": 6,
+    "defaultValue": 1
+  },
+  {
+    "id": "hotel_stars",
+    "type": "rate",
+    "label": "Класс отеля",
+    "defaultValue": 0
+  },
+  {
+    "id": "cities",
+    "type": "checkbox_group",
+    "label": "Курорты",
+    "defaultValue": [],
+    "options": [
+      { "value": "Alanya", "label": "Аланья" },
+      { "value": "Istanbul", "label": "Стамбул" }
+    ]
+  },
+  {
+    "id": "budget",
+    "type": "range_input",
+    "label": "Бюджет (РУБ)",
+    "defaultValue": { "from": "", "to": "" }
+  },
+  {
+    "id": "hotel_type",
+    "type": "select",
+    "label": "Тип отеля",
+    "defaultValue": "Любой",
+    "options": [
+      { "value": "any", "label": "Любой" },
+      { "value": "hotel", "label": "Отель" },
+      { "value": "resort", "label": "База отдыха" },
+      { "value": "guesthouse", "label": "Гостевой дом" },
+      { "value": "apartments", "label": "Апартаменты" },
+      { "value": "villa", "label": "Вилла" },
+      { "value": "hostel", "label": "Хостел" }
+    ]
+  },
+  {
+    "id": "pitanie",
+    "type": "select",
+    "label": "Питание",
+    "defaultValue": "",
+    "options": [
+      { "value": "", "label": "Любое" },
+      { "value": "On", "label": "Включено" },
+      { "value": "Off", "label": "Не включено" }
+    ]
+  },
+  {
+    "id": "extended_filters",
+    "type": "select",
+    "label": "Расширенные фильтры",
+    "defaultValue": "Первая линия",
+    "options": [
+      { "value": "first_line", "label": "Первая линия" },
+      { "value": "sand_beach", "label": "Песчанный пляж" },
+      { "value": "private_beach", "label": "Свой пляж" },
+      { "value": "guaranteed_seats", "label": "Гарантия мест" }
+    ]
+  },
+  {
+    "id": "hotels_search",
+    "type": "search_list_file",
+    "label": "Список отелей",
+    "sourceFile": "tours.json",
+    "defaultValue": []
+  },
+  {
+    "id": "only_charter",
+    "type": "checkbox",
+    "label": "Только чартер",
+    "defaultValue": false
+  },
+  {
+    "id": "hotel_guarantee",
+    "type": "checkbox",
+    "label": "Гарантия мест в отеле",
+    "defaultValue": false
+  }
+]

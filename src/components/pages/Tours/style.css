@@ -31,27 +31,62 @@
             outline: none;
         }
 
-        .budget-header {
-            cursor: pointer;
-            padding: 8px;
-            background: transparent;
-            border-radius: 6px;
-            color: #5c6672;
-            font-size: 13px;
+        .budget {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            height: auto;
+            padding: 0;
+            overflow: visible;
         }
-        
+        .budget:hover {
+            background: #f8f8f8;
+        }
+        .budget-header {
+            width: 100%;
+            height: 38px;
 
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 10px;
+
+            cursor: pointer;
+        }
+
+        .arrowing.activeing {
+            transform: rotate(180deg);
+        }
         .budget-body {
-            display: none;
-            /* СКРЫТО ПО УМОЛЧАНИЮ */
-            margin-top: 8px;
+            width: 100%;
+            margin-top: 5px;
+            padding: 12px 10px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            box-shadow: 0 5px 20px rgba(0,0,0,.08);
+        }
+        .price-input {
+            display: flex;
+            align-items: center;
             gap: 8px;
         }
-
-        .budget-body input {
+        .price-input input {
             width: 100%;
-            padding: 6px;
-            margin-bottom: 6px;
+            height: 32px;
+
+            border: 1px solid #ddd;
+            border-radius: 6px;
+
+            padding: 0 8px;
+        }
+        .price-input input:focus {
+            border-color: #4096ff;
+        }
+        .price-input span {
+            color: #777;
         }
 
         * {
@@ -343,8 +378,8 @@
             position: relative;
             display: flex;
             background-color: white;
-            flex-direction: row;
-            justify-content: space-between;
+            
+            
         }
         .obshee label{
             display: flex;
@@ -1604,4 +1639,8 @@
 
 .scroll-top-btn:hover {
     opacity: 0.7;
+}
+
+.budget{
+    height: auto;
 }

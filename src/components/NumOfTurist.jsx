@@ -4,8 +4,6 @@ function NumOfTurist() {
 
     const [quantity, setQuantity] = useState(1);
 
-    
-
     return (
         <div className="filter-group">
             <label>

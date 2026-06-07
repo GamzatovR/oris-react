@@ -1,23 +1,28 @@
-import { Link } from "react-router-dom";
-import { tours } from "../../../data";
 import logo from "../../../assets/logotype.png"
 import domik from "../../../assets/domik.svg"
 import "./style.css"
-import Calendar from "../../calendar";
-import NumOfTurist from "../../NumOfTurist";
 import DisplayTours from "../../DisplayTours";
-import CityList from "../../CityList";
-import HotelsList from "../../HotelsList";
-import StarsInFilters from "../../StarsInFilters";
-import EnterBudget from "../../EnterBudget";
-import SelectTypeHotel from "../../SelectTypeHotel";
-import SelectPitanie from "../../SelectPitanie";
-import SelectFilters from "../../SelectFilters";
 import PartAfterFilters from "../../PartAfterFilters";
 import PartAfterToursCards from "../../PartsAfterTourCards";
 import Footer from "../../Footer";
+import TourSearchForm from "../../TourSearchForm.jsx";
 
+import { useTours } from "../../../hooks/useTours.js";
+import { filterTours } from "../../TourSearchForm.jsx"
+import { useState } from "react";
 const Tours = () => {
+
+    const { tours, loading } = useTours();
+    const [filteredToursResult, setFilteredToursResult] = useState(tours);
+    const handleSearch = (currentFiltersState) => {
+        const result = filterTours(tours, currentFiltersState);
+        setFilteredToursResult(result);
+        
+        console.log("Найденные отели:", result);
+        // Здесь этот массив result ты можешь передавать дальше в компонент 
+        // отображения карточек отелей под формой поиска.
+    };
+
     return (
         <>
             <header>
@@ -78,96 +83,15 @@ const Tours = () => {
                     </p>
                 </div>
                 <div className="container">
-                    <div className="filters">
-                        <div className="blue_part">
-                        <div className="search-toggle">
-                            <label className="toggle-option">
-                                <input
-                                    className="inputs"
-                                    type="radio"
-                                    name="searchType"
-                                    defaultValue="tours"
-                                    defaultChecked=""
-                                />
-                                <span className="toggle-label">✈️ Туры с перелётом</span>
-                            </label>
-                            <label className="toggle-option" style={{ marginLeft: 10 }}>
-                                <input
-                                    className="inputs"
-                                    type="radio"
-                                    name="searchType"
-                                    defaultValue="hotels"
-                                />
-                                <span className="toggle-label">🏨 Отели</span>
-                            </label>
-                        </div>
-                        <div id="tour-filters" className="filters-block active">
-                            <div className="filter-group">
-                                <label>Город вылета</label>
-                                <select defaultValue=""  id="tour-departure" className="gruppa">
-                                    <option value="">Выберите город</option>
-                                    <option value="kazan">Казань</option>
-                                    <option value="moscow">Москва</option>
-                                    <option value="spb">Санкт-Петербург</option>
-                                </select>
-                            </div>
-                            <div className="filter-group">
-                                <label>Страна</label>
-                                <select defaultValue="" id="tour-country" className="large-select gruppa">
-                                    <option value="">Выберите страну</option>
-                                    <option value="turkey">Турция</option>
-                                    <option value="egypt">Египет</option>
-                                    <option value="thailand">Тайланд</option>
-                                </select>
-                            </div>
-                            <Calendar />
-                            <NumOfTurist />
-                        </div>
-                        </div>
-                        <div className="gray-part SearchingFormFlexBlock">
-                            <div className="first-part SearchingFormColumnFlexBlock">
-                                
-                                <StarsInFilters />
-                                
-                                <CityList />
-                                
-                                <EnterBudget />
-                            </div>
-                            
-                            <div className="second-part">
-                                <div className="SearchingFormFlexBlock">
-                                    
-                                    <SelectTypeHotel />
 
-                                    <SelectPitanie />
-
-                                    <SelectFilters />
-                                    
-                                </div>
-                                <HotelsList />
-                                <div className="SearchingFormFlexBlock">
-                                    <div className="svo obshee charter">
-                                        Только чартер
-                                        <input type="checkbox" />
-                                    </div>
-                                    <div className="svo obshee charter">
-                                        Гарантия мест в отеле
-                                        <input type="checkbox" />
-                                    </div>
-                                    <button id="searchToursBtn">Найти туры</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <TourSearchForm onSearch={handleSearch}/>
 
                     <PartAfterFilters />
 
-                    <DisplayTours />
+                    <DisplayTours tours={filteredToursResult} />
 
                     <PartAfterToursCards />
                     
-                    
-
                 </div>
                 <Footer />
             </div>
